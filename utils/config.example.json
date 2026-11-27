@@ -1,0 +1,16 @@
+{
+  "win_size": null,
+  "local_size": null,
+  "global_size": null,
+  "anormly_ratio": null,
+  "batch_size": null,
+  "num_epochs": null,
+  "r": null,
+  "topk_k": null,
+  "seed": null,
+  "d_model": null,
+  "step": null,
+  "lr": null,
+  "input_c": null,
+  "output_c": null
+}

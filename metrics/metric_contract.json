@@ -1,0 +1,24 @@
+{
+  "metric_protocol": "fiad_pa_binary_vus_100_v1",
+  "sha256": {
+    "metrics/AUC.py": "66d817fb382296d16f087035557c983871a0ac1bfd5fc0f55e3a90a3f8aaf3e2",
+    "metrics/customizable_f1_score.py": "f4b84804df53a6004568c9da83bfb2b8908400e7fe7c1a452f5e51ac447733e1",
+    "metrics/evaluate_utils.py": "d7ccccd844df1af99466b3ebd6f76a1c513b37bc1121054e0398256f2511fcf2",
+    "metrics/f1_score_f1_pa.py": "10892fe40e5d91094711695d8a6778a8752cfd40c9f548b70b9935ad17eafce7",
+    "metrics/fc_score.py": "1b5116c4546c15ef18300f57cd8748ed1a9d2fbba2cbf3e31d0bfe6b76fb230e",
+    "metrics/Matthews_correlation_coefficient.py": "043f573be354e0cf0628730aa787b6d493b731e9371064e8df9cf49f84e28cd7",
+    "metrics/metrics.py": "fffe2ea86b5d2e6e7e53845cbab479ce22891d24fb53fe3d4ec32fb745d94d61",
+    "metrics/precision_at_k.py": "cff56261a65a2b6ffbec4b3b980c25597020db10ea0e45bcbb2232578937cc85",
+    "metrics/affiliation/_affiliation_zone.py": "84ad280794a0d06f32c76a73818d6517d0c9cd539f46de78f5dbdd7ffe2f4caf",
+    "metrics/affiliation/_integral_interval.py": "19354ffc28bd845a4ff8f773bd2c875ac42b51120b59a4f34c12bd9f890f1736",
+    "metrics/affiliation/_single_ground_truth_event.py": "b6777235607d3c8f3e2ca2e536d0ab2bfdb5941194e2590255ba2cade066c95e",
+    "metrics/affiliation/generics.py": "16743b204d24feb8ba9deaabceb7b0cf900520136e8a3b77e499448fcaafbfc9",
+    "metrics/affiliation/metrics.py": "dc4215afd9d29a1f0f4b47faeee11fbfa594869b824b5b558f38f2afd3cda836",
+    "metrics/vus/metrics.py": "9ccad2571e0262d8b30af5343109e99de0d98e2867abfc6c56b333f79a09b526",
+    "metrics/vus/analysis/robustness_eval.py": "b97316177a4294515b2500edd9915ab3f3155504187b2097023bce76867a7962",
+    "metrics/vus/models/distance.py": "5c8a47214d46d7f1fe8c7aa3c40e00ca7a622b962fdc3d7b0f2b24bf32b39932",
+    "metrics/vus/models/feature.py": "d1375c1ccf86df4572ed74d9d68a9c657d11676b387ca6662ccffc62678b6518",
+    "metrics/vus/utils/metrics.py": "6fe84bc84868abca7907c7b0ef69dd6e65c0f159034886dccb8a12ff9dd2b84b",
+    "metrics/vus/utils/slidingWindows.py": "48d97d98176a82eac556307555edab1d137933d318ffda64f2e707443276727b"
+  }
+}
